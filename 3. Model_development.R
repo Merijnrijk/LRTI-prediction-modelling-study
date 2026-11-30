@@ -38,15 +38,12 @@ library(metafor)
 library(CalibrationCurves)
 library(ggthemes)
 library(dcurves)
+library(rstudioapi)
 options(scipen=999, digits=3)
-# Set paths for input and output data
-path_input <- # Insert path where input data is stored
-path_output <- # insert path where output will be stored
 
-# Step 2: load data file
-setwd(path_input)
+# Step 2: Set working directory, load data file
+setwd(selectDirectory())
 E <- read.csv('Development_cohort_linked.csv')
-setwd(path_output) # set to output path for saving results
 
 # Step 3: create candidate predictors comprising multiple variables
 E$Datum_griep_vaccin_1 <- dmy(E$Datum_griep_vaccin_1)
