@@ -350,4 +350,5 @@ E <- left_join(E, icd, by = c('rin', 'indexdate'), relationship = 'one-to-one')
 rm(icd) # remove unecessary object
 
 # save dataframe
+setwd(selectDirectory())
 write.csv(E, 'Development_cohort_linked.csv')
