@@ -1,10 +1,8 @@
-## Set paths for input and output data
-path_input <- # Insert path where input data is stored
-path_output <- # insert path where output will be stored
+## Set working directory
+library(rstudioapi)
+setwd(selectDirectory())
 
 ## Loading data
-# Replace 'Development_cohort.csv' with name of development cohort file
-setwd(path_input)
 E <- read.csv('Development_cohort.csv', header = T, sep = ',') # Load cohort file
 
 ## Loading packages
@@ -352,5 +350,4 @@ E <- left_join(E, icd, by = c('rin', 'indexdate'), relationship = 'one-to-one')
 rm(icd) # remove unecessary object
 
 # save dataframe
-setwd(path_output)
 write.csv(E, 'Development_cohort_linked.csv')
