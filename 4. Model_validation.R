@@ -1,14 +1,10 @@
 ## First run development script up to model development (step 7) ##
 
-## Set paths for input and output data
-path_input <- # Insert path where input data is stored
-path_output <- # insert path where output will be stored
-
-## Load validation cohort
+## Set working directory, load validation cohort
 library(tidyverse)
-setwd(path_input)
+library(rstudioapi)
+setwd(selectDirectory())
 anha <- read.csv('Validation_cohort_linked.csv')
-setwd(path_output) # set to output path for saving results
 
 ## Some last datacleaning
 anha$start_epi <- ymd(anha$start_epi)
