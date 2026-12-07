@@ -1,7 +1,7 @@
 This repository contains R scripts that were used in a prediction model development and external validation study among patients aged ≥40 years 
 presenting to general practice with a lower respiratory tract infection (LRTI).
 
-The publication of the study can be found via this link: (to be determined, currently submitted)
+The publication of the study in BMC Medicine can be found via this link: https://link.springer.com/article/10.1186/s12916-026-05463-x
 
 Inclusion criteria:
 - Age ≥40 years at index date (i.e. LRTI diagnosis)
